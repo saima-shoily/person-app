@@ -1,19 +1,15 @@
 # Person App
 
-## Commands Used
-
-### Git Commands
+## Git Commands Used
 git init  
 git add .  
 git commit -m "Init"  
 git branch -M main  
 git remote add origin <repo-url>  
-git push -u origin main  
-git commit -m "Add Person class and build project"  
-git push origin main
+git push -u origin main
 
-### Maven Commands
+## Maven Command
 mvn clean install
 
-## Project Description
-Simple Spring Boot project with a Person class created for learning Git and Maven workflow.
+## Description
+Simple Spring Boot project with a Person class.
